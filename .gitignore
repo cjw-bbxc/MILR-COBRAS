@@ -1,0 +1,13 @@
+.idea
+__pycache__
+_build
+
+others/examples/.ipynb_checkpoints/
+cobras_ts.egg-info/
+build/*0
+dist/*
+cobras_ts/cli/webapp_images/static/to_cluster/*
+/others/examples/log/
+/datasets/
+/results/
+out
