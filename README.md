@@ -4,12 +4,33 @@
 
 ## Table of Contents
 
+- [Citation](#Citation)
 - [Background](#background)
 - [Install](#install)
 - [Datasets](#datasets)
 - [Usage](#usage)
 - [Contact](#contact)
 - [License](#license)
+
+## Citation
+
+If you use MILR-COBRAS in your research, please cite our paper:
+
+```bibtex
+@article{zhou2025lrcobras,
+  title     = {{LR-COBRAS:} {A} logic reasoning-driven interactive medical image data annotation algorithm},
+  author    = {Zhou, Ning and Cao, Jiawei},
+  journal   = {Computerized Medical Imaging and Graphics},
+  volume    = {124},
+  pages     = {102623},
+  year      = {2025},
+  doi       = {10.1016/j.compmedimag.2025.102623}
+}
+```
+
+[![Paper](https://img.shields.io/badge/Paper-Elsevier-blue)](https://doi.org/10.1016/j.compmedimag.2025.102623)
+
+
 
 ## Background
 
